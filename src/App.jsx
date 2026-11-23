@@ -1,21 +1,25 @@
-import SquareCard from './squareCard.jsx'
+import SideBar from "./SideBar"
+import TopBar from "./TopBar"
+import { AlbumCardRow, SongCardCol } from "./CardWrapper.jsx"
+
 
 function App() {
 
   return (
     <>
-    <div className='flex m-6 gap-6'>
+      <div className='flex h-screen bg-hello overflow-hidden' >
 
-    <SquareCard name="artist 1" num={1} />
-    <SquareCard name="artist 2" num={2} />
-    <SquareCard name="artist 3" num={3} />
-    <SquareCard name="artist 4" num={4} />
-    <SquareCard name="artist 5" num={5} />
-    <SquareCard name="artist 6" num={6} />
-    <SquareCard name="artist 7" num={7} />
-    <SquareCard name="artist 8" num={8} />
-    <SquareCard name="artist 9" num={9} />
-    </div>
+        <SideBar />
+
+        {/* main Content */}
+        <div className='flex-1 overflow-hidden h-full bg-[hsl(80,14%,3%)] rounded-l-3xl'>
+          <TopBar />
+          <AlbumCardRow/>
+          <SongCardCol/>
+          
+        </div>
+
+      </div>
     </>
   )
 }

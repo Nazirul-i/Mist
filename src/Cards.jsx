@@ -5,11 +5,11 @@ import { useState, useEffect } from "react";
 
 
 
-export function SquareCard({ image = "/coverArt/MusicCover/Cover 1.png", name = "Album Name", singer = "None" }) {
+export function SquareCard({ image = "cover1.webp", name = "Album Name", singer = "None" }) {
     return (
         <div className=" w-fit h-fit p-4 flex flex-col items-end shrink-0 rounded-md grainy">
             <div>
-                <img className='w-45 h-45 rounded-sm object-cover object-center' src={image} alt={name} />
+                <img className='w-45 h-45 rounded-sm object-cover object-center' src={`Mist/posters/sec2/${image}`} alt={name} />
                 <div className=''>
                     <div className="text-dark-90 font-semibold mt-4"> {name} </div>
                     <div className="text-grey-70 text-xs"> {singer} </div>
@@ -29,7 +29,7 @@ export function RectangularCard({ image = "https://placehold.co/48", name = "Son
     return (
         <div className='flex justify-between w-full h-fit items-center px-5 py-3 rounded-md bg-white hover:bg-white-5'>
             <div className='flex gap-6 items-center'>
-                <img className="rounded-md w-12 h-12 object-cover shrink-0" src={image} alt={name} />
+                <img className="rounded-md w-12 h-12 object-cover shrink-0" src={`Mist/posters/sec1/${image}`}  alt={name} />
                 <div className='flex flex-col '>
                     <span className='text-dark-90 font-semibold text-base'>{name}</span>
                     <span className='text-grey-60 text-sm'>{singer}</span>

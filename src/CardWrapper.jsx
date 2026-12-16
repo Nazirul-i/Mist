@@ -8,20 +8,14 @@ export function AlbumCardRow() {
 
             </div>
             <div className="flex flex-1 overflow-y-hidden overflow-x-auto scrollbar-none">
-<<<<<<< HEAD
-                <SquareCard image="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.gRs_qZQgQGJtFRxbBZG8OwHaEX%3Fpid%3DApi&f=1&ipt=ed28f8d5314faff4ca88af83b1ddea4ccb53094e471cf2cab2b0a272028d7f42&ipo=images" name="Midnight Dreams" singer="Nnen" />
-                <SquareCard image="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.gRs_qZQgQGJtFRxbBZG8OwHaEX%3Fpid%3DApi&f=1&ipt=ed28f8d5314faff4ca88af83b1ddea4ccb53094e471cf2cab2b0a272028d7f42&ipo=images" name="Golden Hour" singer="Len Roc" />
-=======
-                <SquareCard image="posters/sec_2/cover1.webp" name="Midnight Dreams" singer="Nnen" />
-                <SquareCard image=".\posters\sec_2\cover2.webp" name="Golden Hour" singer="Len Roc" />
->>>>>>> 6119ccdaee266a7bb580347934153995d0f486ac
-                <SquareCard image="posters\sec2\cover3.webp" name="Ocean Echoes" singer="Alex Morgan" />
-                <SquareCard image="public\posters\sec_2\cover4.webp" name="Lost in Paradise" singer="Sarah Blake" />
-                <SquareCard image="public\posters\sec_2\cover5.webp" name="Neon Nights" singer="Chris Taylor" />
-                <SquareCard image="public\posters\sec_2\cover6.webp" name="Afterglow" singer="Mia Rivers" />
-                <SquareCard image="public\posters\sec_2\cover7.webp" name="Velvet Skies" singer="Noah Kade" />
-                <SquareCard image="public\posters\sec_2\cover8.webp" name="Summer Memories" singer="Emma Rose" />
-                <SquareCard image="public\posters\sec_2\cover9.webp" name="Chasing Stars" singer="Daniel Reed" />
+
+                <SquareCard image="cover1.webp" name="Ocean Echoes" singer="Alex Morgan" />
+                <SquareCard image="cover4.webp" name="Lost in Paradise" singer="Sarah Blake" />
+                <SquareCard image="cover6.webp" name="Afterglow" singer="Mia Rivers" />
+                <SquareCard image="cover7.webp" name="Velvet Skies" singer="Noah Kade" />
+                <SquareCard image="cover5.webp" name="Neon Nights" singer="Chris Taylor" />
+                <SquareCard image="cover8.webp" name="Summer Memories" singer="Emma Rose" />
+                <SquareCard image="cover9.webp" name="Chasing Stars" singer="Daniel Reed" />
 
             </div>
         </div>
@@ -44,19 +38,19 @@ export function SongCardCol() {
 
 
 
-                <RectangularCard name="Midnight Dreams" singer="Nnen" time="03:22" image="./posters/sec1/cover1.webp" />
-                <RectangularCard name="Paradise" singer="Len Roc" time="02:02" image="public\posters\sec_1\cover2.webp" />
-                <RectangularCard name="Golden Hour" singer="JVKE" time="03:29" image="public\posters\sec_1\cover3.webp" />
-                <RectangularCard name="Ocean Eyes" singer="Billie Eilish" time="03:20" image="public\posters\sec_1\cover4.webp" />
-                <RectangularCard name="Afterglow" singer="Ed Sheeran" time="03:05" image="public\posters\sec_1\cover5.webp" />
-                <RectangularCard name="Starboy" singer="The Weeknd" time="03:50" image="public\posters\sec_1\cover6.webp" />
-                <RectangularCard name="Dancing Alone" singer="Luna Grey" time="02:48" image="public\posters\sec_1\cover7.webp" />
-                <RectangularCard name="Falling Slowly" singer="James Arthur" time="03:41" image="public\posters\sec_1\cover8.webp" />
-                <RectangularCard name="Neon Lights" singer="Chris Taylor" time="03:16" image="public\posters\sec_1\cover9.webp" />
-                <RectangularCard name="Lost in Time" singer="Ariana Rose" time="04:02" image="public\posters\sec_1\cover10.webp" />
-                <RectangularCard name="Summer Nights" singer="Lauv" time="02:56" image="public\posters\sec_1\cover1.webp" />
-                <RectangularCard name="Velvet Skies" singer="Noah Kade" time="03:34" image="public\posters\sec_1\cover2.webp" />
-                <RectangularCard name="Chasing Stars" singer="Mia Rivers" time="03:11" image="public\posters\sec_1\cover3.webp" />
+                <RectangularCard name="Midnight Dreams" singer="Nnen" time="03:22" image="cover1.webp" />
+                <RectangularCard name="Paradise" singer="Len Roc" time="02:02" image="cover2.webp" />
+                <RectangularCard name="Golden Hour" singer="JVKE" time="03:29" image="cover3.webp" />
+                <RectangularCard name="Ocean Eyes" singer="Billie Eilish" time="03:20" image="cover4.webp" />
+                <RectangularCard name="Afterglow" singer="Ed Sheeran" time="03:05" image="cover5.webp" />
+                <RectangularCard name="Starboy" singer="The Weeknd" time="03:50" image="cover6.webp" />
+                <RectangularCard name="Dancing Alone" singer="Luna Grey" time="02:48" image="cover7.webp" />
+                <RectangularCard name="Falling Slowly" singer="James Arthur" time="03:41" image="cover8.webp" />
+                <RectangularCard name="Neon Lights" singer="Chris Taylor" time="03:16" image="cover9.webp" />
+                <RectangularCard name="Lost in Time" singer="Ariana Rose" time="04:02" image="cover10.webp" />
+                <RectangularCard name="Summer Nights" singer="Lauv" time="02:56" image="cover1.webp" />
+                <RectangularCard name="Velvet Skies" singer="Noah Kade" time="03:34" image="cover2.webp" />
+                <RectangularCard name="Chasing Stars" singer="Mia Rivers" time="03:11" image="cover3.webp" />
 
 
 

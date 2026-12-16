@@ -44,7 +44,7 @@ export function SongCardCol() {
 
 
 
-                <RectangularCard name="Midnight Dreams" singer="Nnen" time="03:22" image="/posters/sec_1/cover1.webp" />
+                <RectangularCard name="Midnight Dreams" singer="Nnen" time="03:22" image="./posters/sec1/cover1.webp" />
                 <RectangularCard name="Paradise" singer="Len Roc" time="02:02" image="public\posters\sec_1\cover2.webp" />
                 <RectangularCard name="Golden Hour" singer="JVKE" time="03:29" image="public\posters\sec_1\cover3.webp" />
                 <RectangularCard name="Ocean Eyes" singer="Billie Eilish" time="03:20" image="public\posters\sec_1\cover4.webp" />

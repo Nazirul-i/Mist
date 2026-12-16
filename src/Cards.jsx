@@ -9,7 +9,7 @@ export function SquareCard({ image = "cover1.webp", name = "Album Name", singer 
     return (
         <div className=" w-fit h-fit p-4 flex flex-col items-end shrink-0 rounded-md grainy">
             <div>
-                <img className='w-45 h-45 rounded-sm object-cover object-center' src={`Mist/posters/sec2/${image}`} alt={name} />
+                <img className='w-45 h-45 rounded-sm object-cover object-center' src={`${import.meta.env.BASE_URL}/posters/sec2/${image}`} alt={name} />
                 <div className=''>
                     <div className="text-dark-90 font-semibold mt-4"> {name} </div>
                     <div className="text-grey-70 text-xs"> {singer} </div>

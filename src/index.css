@@ -1,10 +1,41 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
+@import 'tailwindcss';
 
 @theme{
-    --color-hello : #00000
+    --color-dark-95: hsl(0, 0%, 5%);
+    --color-dark-90: hsl(0, 0%, 10%);
+    --color-dark-85: hsl(0, 0%, 15%);
+    --color-grey-70: hsl(0, 0%, 30%);
+    --color-grey-60: hsl(0, 0%, 40%);
+    --color-mute-white: hsl(0, 0%, 50%);
+    --color-off-white: hsl(0, 0%, 85%);
+    --color-white-10: hsl(0, 0%, 90%);
+    --color-white-5: hsl(0, 0%, 95%);
+    --color-white-3: hsl(0, 0%, 97%);
+    --color-clear-white: hsl(0, 0%, 99%);
+    --font-sans: "Inter", sans-serif;
+    
+}
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+  body {
+    font-family: "Inter", sans-serif;
+  }
 }
 
 .scrollbar-none {
@@ -14,4 +45,20 @@
 
 .scrollbar-none::-webkit-scrollbar {
     display: none;
+}
+
+.grainy {
+  position: relative;
+  isolation: isolate;
+}
+
+.grainy::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/grain.svg");
+  background-repeat: repeat;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: -1;
 }

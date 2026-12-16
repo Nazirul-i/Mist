@@ -15,7 +15,7 @@ export function AlbumCardRow() {
                 <SquareCard image="posters/sec_2/cover1.webp" name="Midnight Dreams" singer="Nnen" />
                 <SquareCard image=".\posters\sec_2\cover2.webp" name="Golden Hour" singer="Len Roc" />
 >>>>>>> 6119ccdaee266a7bb580347934153995d0f486ac
-                <SquareCard image="public\posters\sec_2\cover3.webp" name="Ocean Echoes" singer="Alex Morgan" />
+                <SquareCard image="posters\sec2\cover3.webp" name="Ocean Echoes" singer="Alex Morgan" />
                 <SquareCard image="public\posters\sec_2\cover4.webp" name="Lost in Paradise" singer="Sarah Blake" />
                 <SquareCard image="public\posters\sec_2\cover5.webp" name="Neon Nights" singer="Chris Taylor" />
                 <SquareCard image="public\posters\sec_2\cover6.webp" name="Afterglow" singer="Mia Rivers" />

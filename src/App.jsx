@@ -38,6 +38,7 @@ function App() {
 
           </div>
             <OnlineFriendsTab/>
+            <img src="public\posters\sec_2\cover1.webp" alt="" />
 
           
           <PlaylistCardWrapper />

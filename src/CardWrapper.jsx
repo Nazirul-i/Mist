@@ -8,8 +8,8 @@ export function AlbumCardRow() {
 
             </div>
             <div className="flex flex-1 overflow-y-hidden overflow-x-auto scrollbar-none">
-                <SquareCard image="" name="Midnight Dreams" singer="Nnen" />
-                <SquareCard image="public\posters\sec_2\cover2.webp" name="Golden Hour" singer="Len Roc" />
+                <SquareCard image="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.gRs_qZQgQGJtFRxbBZG8OwHaEX%3Fpid%3DApi&f=1&ipt=ed28f8d5314faff4ca88af83b1ddea4ccb53094e471cf2cab2b0a272028d7f42&ipo=images" name="Midnight Dreams" singer="Nnen" />
+                <SquareCard image="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.gRs_qZQgQGJtFRxbBZG8OwHaEX%3Fpid%3DApi&f=1&ipt=ed28f8d5314faff4ca88af83b1ddea4ccb53094e471cf2cab2b0a272028d7f42&ipo=images" name="Golden Hour" singer="Len Roc" />
                 <SquareCard image="public\posters\sec_2\cover3.webp" name="Ocean Echoes" singer="Alex Morgan" />
                 <SquareCard image="public\posters\sec_2\cover4.webp" name="Lost in Paradise" singer="Sarah Blake" />
                 <SquareCard image="public\posters\sec_2\cover5.webp" name="Neon Nights" singer="Chris Taylor" />

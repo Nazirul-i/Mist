@@ -29,7 +29,7 @@ export function RectangularCard({ image = "https://placehold.co/48", name = "Son
     return (
         <div className='flex justify-between w-full h-fit items-center px-5 py-3 rounded-md bg-white hover:bg-white-5'>
             <div className='flex gap-6 items-center'>
-                <img className="rounded-md w-12 h-12 object-cover shrink-0" src={`Mist/posters/sec1/${image}`}  alt={name} />
+                <img className="rounded-md w-12 h-12 object-cover shrink-0" src={`${import.meta.env.BASE_URL}/posters/sec1/${image}`}  alt={name} />
                 <div className='flex flex-col '>
                     <span className='text-dark-90 font-semibold text-base'>{name}</span>
                     <span className='text-grey-60 text-sm'>{singer}</span>

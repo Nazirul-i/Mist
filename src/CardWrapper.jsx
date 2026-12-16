@@ -9,7 +9,7 @@ export function AlbumCardRow() {
             </div>
             <div className="flex flex-1 overflow-y-hidden overflow-x-auto scrollbar-none">
                 <SquareCard image="posters/sec_2/cover1.webp" name="Midnight Dreams" singer="Nnen" />
-                <SquareCard image="public\posters\sec_2\cover2.webp" name="Golden Hour" singer="Len Roc" />
+                <SquareCard image=".\posters\sec_2\cover2.webp" name="Golden Hour" singer="Len Roc" />
                 <SquareCard image="public\posters\sec_2\cover3.webp" name="Ocean Echoes" singer="Alex Morgan" />
                 <SquareCard image="public\posters\sec_2\cover4.webp" name="Lost in Paradise" singer="Sarah Blake" />
                 <SquareCard image="public\posters\sec_2\cover5.webp" name="Neon Nights" singer="Chris Taylor" />

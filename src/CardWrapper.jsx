@@ -8,7 +8,7 @@ export function AlbumCardRow() {
 
             </div>
             <div className="flex flex-1 overflow-y-hidden overflow-x-auto scrollbar-none">
-                <SquareCard image="https://placehold.co/72/333333/FFFFFF?text=Mix1" name="Midnight Dreams" singer="Nnen" />
+                <SquareCard image="public/posters/sec_2/cover1.webp" name="Midnight Dreams" singer="Nnen" />
                 <SquareCard image="public\posters\sec_2\cover2.webp" name="Golden Hour" singer="Len Roc" />
                 <SquareCard image="public\posters\sec_2\cover3.webp" name="Ocean Echoes" singer="Alex Morgan" />
                 <SquareCard image="public\posters\sec_2\cover4.webp" name="Lost in Paradise" singer="Sarah Blake" />
